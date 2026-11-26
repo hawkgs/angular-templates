@@ -63,7 +63,7 @@ export class TextareaComponent implements AfterViewInit {
   formatCtrls = input<Set<HTMLElement>>(new Set());
 
   textSelect = output<string>();
-  input = output<string>();
+  contentChange = output<string>();
   ref = output<HTMLElement>();
   ctrl = output<TextareaController>();
 
@@ -154,7 +154,7 @@ export class TextareaComponent implements AfterViewInit {
 
       this._selection.insertText('\u2003');
       const html = this.editor().nativeElement.innerHTML;
-      this.input.emit(html);
+      this.contentChange.emit(html);
     }
   }
 
@@ -174,6 +174,6 @@ export class TextareaComponent implements AfterViewInit {
     }
 
     const html = this.editor().nativeElement.innerHTML;
-    this.input.emit(html);
+    this.contentChange.emit(html);
   }
 }

@@ -125,6 +125,8 @@ export class DropGridComponent implements AfterViewInit {
    * Emits events throughout drag lifecycle.
    * Runs outside of NgZone.
    */
+
+  // eslint-disable-next-line @angular-eslint/no-output-native
   drag = output<DragEvent>();
 
   /**

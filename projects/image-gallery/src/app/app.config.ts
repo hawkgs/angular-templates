@@ -1,5 +1,8 @@
 import { ApplicationConfig, provideZoneChangeDetection } from '@angular/core';
-import { provideClientHydration } from '@angular/platform-browser';
+import {
+  provideClientHydration,
+  withNoIncrementalHydration,
+} from '@angular/platform-browser';
 import { provideRouter } from '@angular/router';
 import { provideWindow } from '@ngx-templates/shared/services';
 import { withFetchMock, provideFetchApi } from '@ngx-templates/shared/fetch';
@@ -10,7 +13,7 @@ export const appConfig: ApplicationConfig = {
   providers: [
     provideRouter(APP_ROUTES),
     provideZoneChangeDetection({ eventCoalescing: true }),
-    provideClientHydration(),
+    provideClientHydration(withNoIncrementalHydration()),
     // Drop the `withFetchMock` implementation argument in order to
     // perform actual network requests via the native Fetch API.
     provideFetchApi(withFetchMock(imgGalleryRequestResponseMock)),

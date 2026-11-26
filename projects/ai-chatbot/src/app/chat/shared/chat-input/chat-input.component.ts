@@ -35,7 +35,7 @@ export class ChatInputComponent implements AfterViewInit {
 
   textarea = viewChild.required<ElementRef>('textarea');
   send = output<InputEvent>();
-  abort = output<void>();
+  abortRequest = output<void>();
   processing = signal<boolean>(false);
 
   ngAfterViewInit() {
@@ -67,7 +67,7 @@ export class ChatInputComponent implements AfterViewInit {
   }
 
   abortProcessing() {
-    this.abort.emit();
+    this.abortRequest.emit();
     this.focus();
   }
 

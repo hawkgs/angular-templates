@@ -9,7 +9,7 @@ import { PREDEFINED_MESSAGES } from './predefined-msgs';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class ChatIntroComponent {
-  message = output<string>();
+  messageSelect = output<string>();
 
   predefinedMessages = PREDEFINED_MESSAGES;
 }

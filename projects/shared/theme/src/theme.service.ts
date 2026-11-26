@@ -23,13 +23,12 @@ const getThemeClass = (t: ThemeType) => `ngx-${t}-theme`;
 export class ThemeService {
   private _doc = inject(DOCUMENT);
   private _storage = inject(LocalStorage);
+  private _renderer: Renderer2 = inject(RendererFactory2).createRenderer(
+    null,
+    null,
+  );
 
-  private _renderer: Renderer2;
   private _current = signal<ThemeType | null>(null);
-
-  constructor(rendererFactory: RendererFactory2) {
-    this._renderer = rendererFactory.createRenderer(null, null);
-  }
 
   /**
    * Returns a read-only Signal with the current theme.

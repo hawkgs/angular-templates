@@ -31,7 +31,7 @@
   [formatCtrls]="formatCtrls()"
   (ref)="docStore.provideSource($event)"
   (ctrl)="onTextareaControllerInit($event)"
-  (input)="onInput()"
+  (contentChange)="onInput()"
   (textSelect)="onTextSelect($event)"
 />
 @if (showAiEnhancer()) {

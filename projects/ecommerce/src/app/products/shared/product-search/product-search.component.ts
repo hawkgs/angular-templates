@@ -24,7 +24,7 @@ import { SearchInputComponent } from '../../../shared/search-input/search-input.
 })
 export class ProductSearchComponent {
   private _formBuilder = inject(FormBuilder);
-  search = output<string>();
+  searchTerm = output<string>();
 
   searchForm = this._formBuilder.group({
     searchString: [''],
@@ -34,6 +34,6 @@ export class ProductSearchComponent {
     e.preventDefault();
     const searchString = this.searchForm.value.searchString || '';
 
-    this.search.emit(searchString);
+    this.searchTerm.emit(searchString);
   }
 }

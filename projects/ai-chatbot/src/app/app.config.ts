@@ -1,5 +1,8 @@
 import { ApplicationConfig, provideZoneChangeDetection } from '@angular/core';
-import { provideClientHydration } from '@angular/platform-browser';
+import {
+  provideClientHydration,
+  withNoIncrementalHydration,
+} from '@angular/platform-browser';
 import { provideRouter } from '@angular/router';
 
 import { provideWindow } from '@ngx-templates/shared/services';
@@ -16,7 +19,7 @@ import { provideGeminiApi } from './shared/utils/gemini-api';
 export const appConfig: ApplicationConfig = {
   providers: [
     provideZoneChangeDetection({ eventCoalescing: true }),
-    provideClientHydration(),
+    provideClientHydration(withNoIncrementalHydration()),
     provideRouter(APP_ROUTES),
     provideWindow(),
     // Drop the `withFetchMock` implementation argument along with

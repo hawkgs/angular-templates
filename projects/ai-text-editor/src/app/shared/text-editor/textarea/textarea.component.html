@@ -2,7 +2,7 @@
   #editor
   class="ate-textarea"
   contenteditable
-  (input)="input.emit(editor.innerHTML)"
+  (input)="contentChange.emit(editor.innerHTML)"
   (mousedown)="onMousedown()"
   (focusin)="onFocus()"
   (focusout)="onBlur()"

@@ -58,7 +58,7 @@
               "budgets": [
                 {
                   "type": "initial",
-                  "maximumWarning": "500kb",
+                  "maximumWarning": "600kb",
                   "maximumError": "1mb"
                 },
                 {
@@ -137,6 +137,7 @@
         "lint": {
           "builder": "@angular-eslint/builder:lint",
           "options": {
+            "eslintConfig": "projects/ecommerce/eslint.config.js",
             "lintFilePatterns": [
               "projects/ecommerce/**/*.ts",
               "projects/ecommerce/**/*.html"
@@ -210,7 +211,7 @@
               "budgets": [
                 {
                   "type": "initial",
-                  "maximumWarning": "500kb",
+                  "maximumWarning": "600kb",
                   "maximumError": "1mb"
                 },
                 {
@@ -283,6 +284,7 @@
         "lint": {
           "builder": "@angular-eslint/builder:lint",
           "options": {
+            "eslintConfig": "projects/dashboard/eslint.config.js",
             "lintFilePatterns": [
               "projects/dashboard/**/*.ts",
               "projects/dashboard/**/*.html"
@@ -330,6 +332,7 @@
         "lint": {
           "builder": "@angular-eslint/builder:lint",
           "options": {
+            "eslintConfig": "projects/shared/eslint.config.js",
             "lintFilePatterns": [
               "projects/shared/**/*.ts",
               "projects/shared/**/*.html"
@@ -393,7 +396,7 @@
               "budgets": [
                 {
                   "type": "initial",
-                  "maximumWarning": "500kB",
+                  "maximumWarning": "600kB",
                   "maximumError": "1MB"
                 },
                 {
@@ -469,6 +472,7 @@
         "lint": {
           "builder": "@angular-eslint/builder:lint",
           "options": {
+            "eslintConfig": "projects/image-gallery/eslint.config.js",
             "lintFilePatterns": [
               "projects/image-gallery/**/*.ts",
               "projects/image-gallery/**/*.html"
@@ -532,7 +536,7 @@
               "budgets": [
                 {
                   "type": "initial",
-                  "maximumWarning": "500kB",
+                  "maximumWarning": "600kB",
                   "maximumError": "1MB"
                 },
                 {
@@ -608,6 +612,7 @@
         "lint": {
           "builder": "@angular-eslint/builder:lint",
           "options": {
+            "eslintConfig": "projects/ai-text-editor/eslint.config.js",
             "lintFilePatterns": [
               "projects/ai-text-editor/**/*.ts",
               "projects/ai-text-editor/**/*.html"
@@ -671,7 +676,7 @@
               "budgets": [
                 {
                   "type": "initial",
-                  "maximumWarning": "500kB",
+                  "maximumWarning": "600kB",
                   "maximumError": "1MB"
                 },
                 {
@@ -747,6 +752,7 @@
         "lint": {
           "builder": "@angular-eslint/builder:lint",
           "options": {
+            "eslintConfig": "projects/kanban/eslint.config.js",
             "lintFilePatterns": [
               "projects/kanban/**/*.ts",
               "projects/kanban/**/*.html"
@@ -810,7 +816,7 @@
               "budgets": [
                 {
                   "type": "initial",
-                  "maximumWarning": "500kB",
+                  "maximumWarning": "600kB",
                   "maximumError": "1MB"
                 },
                 {
@@ -886,6 +892,7 @@
         "lint": {
           "builder": "@angular-eslint/builder:lint",
           "options": {
+            "eslintConfig": "projects/ai-chatbot/eslint.config.js",
             "lintFilePatterns": [
               "projects/ai-chatbot/**/*.ts",
               "projects/ai-chatbot/**/*.html"
@@ -898,7 +905,7 @@
   "cli": {
     "analytics": "c4c2a0b2-4080-475e-8960-7eee1de84d9d",
     "schematicCollections": [
-      "@angular-eslint/schematics"
+      "angular-eslint"
     ]
   },
   "schematics": {

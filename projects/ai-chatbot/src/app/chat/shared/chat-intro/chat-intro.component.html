@@ -2,6 +2,6 @@
 <p class="subtitle">Ask me anything that you are interested about</p>
 <div class="msgs">
   @for (m of predefinedMessages; track m) {
-    <button (click)="message.emit(m)">{{ m }}</button>
+    <button (click)="messageSelect.emit(m)">{{ m }}</button>
   }
 </div>
